@@ -142,8 +142,8 @@ function Login() {
         <path d="M420 0C260 40 -20 180 10 440" stroke="white" strokeWidth="1.5" opacity=".7" />
       </svg>
 
-      <div className="relative flex flex-col gap-6 sm:gap-8 xl:min-h-[680px] xl:h-[calc(100vh-64px)] xl:flex-row xl:gap-6 2xl:min-h-[720px] 2xl:max-h-[960px] 2xl:h-[calc(100vh-120px)] 2xl:gap-[60px]">
-        <section className="flex w-full shrink-0 flex-col justify-start gap-6 xl:justify-between xl:gap-0 xl:h-full xl:min-h-0 xl:w-[42%] 2xl:w-[728px]">
+      <div className="relative flex flex-col gap-6 sm:gap-8 xl:min-h-[680px] xl:flex-row xl:gap-6 2xl:min-h-[720px] 2xl:gap-[60px]">
+        <section className="flex w-full shrink-0 flex-col justify-start gap-6 xl:justify-start xl:gap-8 xl:min-h-[680px] xl:w-[42%] 2xl:min-h-[720px] 2xl:w-[728px]">
           <div className="flex items-center gap-3 sm:gap-4">
             <Link
               to="/"
@@ -284,7 +284,7 @@ function Login() {
                 </button>
               </>
             ) : mode === "signup" && (
-              <div className="mt-[34px] grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div className="mt-[34px] grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-6">
                 <div className="flex flex-col">
                   <label htmlFor="signup-first-name" className="text-right text-base leading-6">
                     الاسم الأول <span className="text-[#A65D69]">*</span>

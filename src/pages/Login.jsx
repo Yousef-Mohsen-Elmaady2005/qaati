@@ -143,7 +143,7 @@ function Login() {
       </svg>
 
       <div className="relative flex flex-col gap-6 sm:gap-8 xl:min-h-[680px] xl:h-[calc(100vh-64px)] xl:flex-row xl:gap-6 2xl:min-h-[720px] 2xl:max-h-[960px] 2xl:h-[calc(100vh-120px)] 2xl:gap-[60px]">
-        <section className="flex min-h-[720px] w-full shrink-0 flex-col justify-start gap-6 xl:justify-between xl:gap-0 xl:h-full xl:min-h-0 xl:w-[42%] 2xl:w-[728px]">
+        <section className="flex w-full shrink-0 flex-col justify-start gap-6 xl:justify-between xl:gap-0 xl:h-full xl:min-h-0 xl:w-[42%] 2xl:w-[728px]">
           <div className="flex items-center gap-3 sm:gap-4">
             <Link
               to="/"

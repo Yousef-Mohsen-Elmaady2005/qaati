@@ -336,7 +336,7 @@ function Login() {
           </p>}
         </section>
 
-        <section className="relative h-[380px] min-h-[380px] w-full flex-1 overflow-hidden rounded-[24px] bg-[#4a2a35] sm:h-[460px] sm:min-h-[460px] sm:rounded-[32px] xl:h-full xl:min-h-0">
+        <section className="relative h-[380px] min-h-[380px] w-full flex-1 overflow-hidden rounded-[24px] bg-[#4a2a35] sm:h-[460px] sm:min-h-[460px] sm:rounded-[32px] xl:h-[680px] xl:min-h-[680px] xl:w-auto 2xl:h-[720px] 2xl:min-h-[720px]">
           {slides.map((slide, index) => (
             <img
               key={index}

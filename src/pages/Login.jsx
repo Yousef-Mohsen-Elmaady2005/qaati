@@ -123,7 +123,7 @@ function Login() {
   return (
     <main
       dir="rtl"
-      className="relative min-h-screen w-full overflow-hidden bg-white p-4 text-black sm:p-8 xl:p-8 2xl:p-[60px]"
+      className="relative min-h-screen w-full overflow-x-hidden bg-white p-4 text-black sm:p-8 xl:p-8 2xl:p-[60px]"
     >
       <div
         aria-hidden="true"

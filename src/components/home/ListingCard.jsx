@@ -104,19 +104,19 @@ function ListingCard({ listing, className = "" }) {
           </p>
         </div>
 
-        <div className="mt-2 grid w-full grid-cols-[1.5fr_1fr_1fr] items-center gap-x-2 border-b border-[#E9E5E6] pb-2 text-[10px] font-medium leading-5 text-[#77717A] lg:text-xs">
-          <span className="flex min-w-0 items-center justify-center gap-1.5 px-1">
+        <div className="mt-2 grid w-full grid-cols-[1.25fr_1fr_1.25fr] items-center border-b border-[#E9E5E6] pb-2 text-[10px] font-medium leading-5 text-[#77717A] lg:grid-cols-[1.5fr_1fr_1fr] lg:text-xs">
+          <span className="flex min-w-0 items-center justify-center gap-1 px-1">
             <FiMapPin aria-hidden="true" className="h-3 w-3 shrink-0 text-[#A65D69]" />
             <span className="truncate">{listing.location}</span>
           </span>
-          <span className="flex min-w-0 items-center justify-center gap-1.5 whitespace-nowrap border-r border-[#E9E5E6] px-1">
+          <span className="flex min-w-0 items-center justify-center gap-1 whitespace-nowrap border-r border-[#E9E5E6] px-1">
             <FiUsers aria-hidden="true" className="h-3 w-3 shrink-0 text-[#A65D69]" />
-            <span>{listing.capacity}</span>
+            <span className="min-w-0 truncate">{listing.capacity}</span>
           </span>
-          <span className="flex min-w-0 items-center justify-center gap-1.5 whitespace-nowrap border-r border-[#E9E5E6] px-1">
+          <span className="flex min-w-0 items-center justify-center gap-1 whitespace-nowrap border-r border-[#E9E5E6] px-1">
             <FiStar aria-hidden="true" className="h-3 w-3 shrink-0 text-[#A65D69]" />
             <span>{listing.rating}</span>
-            <span>({listing.reviewCount} تقييم)</span>
+            <span className="min-w-0 truncate">({listing.reviewCount} تقييم)</span>
           </span>
         </div>
 

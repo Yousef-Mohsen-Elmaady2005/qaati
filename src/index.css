@@ -1,0 +1,357 @@
+@import "tailwindcss";
+@source "./pages/Login.jsx";
+@source "./components/home/FaqSection.jsx";
+@source "./components/home/Footer.jsx";
+@theme {
+  --font-arabic: "Tajawal", sans-serif;
+  --color-primary: #9b4a5a;
+  --color-primary-dark: #7a3445;
+  --color-primary-light: #d98a9b;
+}
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    font-family: var(--font-arabic);
+    color: #1f1f1f;
+    background: #fff;
+  }
+}
+@keyframes testimonial-thumb-in {
+  from { opacity: 0.35; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.packages-section {
+  background-image:
+    radial-gradient(ellipse at 0% 100%, rgb(234 194 220 / 45%), transparent 43%),
+    radial-gradient(ellipse at 100% 0%, rgb(234 194 220 / 35%), transparent 43%);
+}
+.planning-section {
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+  padding: 32px 16px;
+  background-image: radial-gradient(ellipse at 100% 100%, rgb(234 194 220 / 35%), transparent 43%);
+}
+.planning-card {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  direction: ltr;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 32px 20px 28px;
+  border-radius: 28px;
+  color: #fff;
+  background: linear-gradient(105deg, #a65d69 0%, #782b3a 52%, #4e131d 100%);
+  box-shadow: 0 24px 60px rgb(82 24 38 / 18%);
+}
+.planning-ellipse-right {
+  position: absolute;
+  z-index: 0;
+  top: 910px;
+  right: -440px;
+  width: 615px;
+  height: 615px;
+  max-width: none;
+  object-fit: fill;
+  opacity: 0.3;
+  pointer-events: none;
+}
+.planning-pattern {
+  position: absolute;
+  z-index: 0;
+  left: -30%;
+  width: 160%;
+  height: 260px;
+  max-width: none;
+  object-fit: fill;
+  opacity: 0.2;
+  pointer-events: none;
+}
+.planning-pattern-top {
+  top: -145px;
+  transform: rotate(180deg);
+}
+.planning-pattern-bottom {
+  bottom: -145px;
+}
+.planning-copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.planning-copy h2 {
+  max-width: 621px;
+  margin: 0;
+  font-size: clamp(30px, 8vw, 42px);
+  font-weight: 700;
+  line-height: 1.34;
+}
+.planning-copy h2 span {
+  color: #cd7b88;
+}
+.planning-copy p {
+  max-width: 621px;
+  margin: 16px 0 0;
+  color: rgb(255 255 255 / 90%);
+  font-size: 16px;
+  line-height: 1.7;
+}
+.planning-button {
+  display: inline-flex;
+  min-width: 196px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  padding: 10px 32px;
+  border-radius: 9999px;
+  background: #b76678;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 160ms ease;
+}
+.planning-button:hover {
+  background: #c47787;
+}
+.planning-button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+/* The gallery scales as one unit below the wide layout. */
+.planning-gallery {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 460px;
+  aspect-ratio: 1;
+  align-self: center;
+  margin-top: 28px;
+}
+.planning-photo {
+  position: absolute;
+  z-index: 1;
+  width: 47%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 12px 30px rgb(38 8 15 / 20%);
+}
+.planning-photo-one {
+  top: 9%;
+  right: 0;
+}
+.planning-photo-two {
+  top: 0;
+  left: 0;
+}
+.planning-photo-three {
+  top: 53%;
+  left: 0;
+}
+.planning-service-pill {
+  position: absolute;
+  z-index: 3;
+  display: inline-flex;
+  height: 36px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px;
+  border-radius: 9999px;
+  background: #fff;
+  color: #6d2937;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgb(38 8 15 / 12%);
+  direction: rtl;
+}
+.planning-service-icon {
+  flex: none;
+  color: #a65d69;
+}
+.planning-decor-pill .planning-service-icon {
+  width: 20px;
+  height: 20px;
+}
+.planning-hospitality-pill .planning-service-icon {
+  width: 36px;
+  height: 24px;
+}
+.planning-decor-pill,
+.planning-hospitality-pill {
+  left: 76.5%;
+  transform: translateX(-50%);
+}
+.planning-decor-pill {
+  top: 65%;
+}
+.planning-hospitality-pill {
+  top: 82%;
+}
+.planning-sticker {
+  display: none;
+}
+@media (min-width: 640px) {
+  .planning-section {
+    padding: 36px 24px;
+  }
+  .planning-card {
+    padding: 44px 32px 36px;
+    border-radius: 36px;
+  }
+  .planning-pattern {
+    height: 330px;
+    opacity: 0.24;
+  }
+  .planning-pattern-top {
+    top: -185px;
+  }
+  .planning-pattern-bottom {
+    bottom: -185px;
+  }
+  .planning-gallery {
+    max-width: 560px;
+  }
+  .planning-copy h2 {
+    font-size: clamp(38px, 7vw, 48px);
+  }
+  .planning-copy p {
+    font-size: 17px;
+  }
+  .planning-service-pill {
+    height: 42px;
+    font-size: 13px;
+  }
+}
+@media (min-width: 1280px) {
+  .planning-copy-break {
+    display: block;
+  }
+  .planning-section {
+    padding: 40px 64px;
+  }
+  .planning-card {
+    height: 586px;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    border-radius: 40px;
+  }
+  .planning-pattern {
+    left: -85px;
+    width: 1809px;
+    height: 416px;
+    opacity: 0.48;
+  }
+  .planning-pattern-top {
+    top: -252px;
+  }
+  .planning-pattern-bottom {
+    top: 422px;
+    bottom: auto;
+  }
+  .planning-copy {
+    width: 44%;
+    align-items: flex-start;
+    text-align: right;
+  }
+  .planning-copy h2 {
+    font-size: 48px;
+  }
+  .planning-copy p {
+    font-size: 18px;
+    line-height: 1.8;
+  }
+  .planning-gallery {
+    width: 54%;
+    max-width: 752px;
+    aspect-ratio: 752 / 495;
+    margin-top: 0;
+    align-self: auto;
+  }
+  .planning-photo {
+    width: 31.9%;
+    border-radius: 24px;
+  }
+  .planning-photo-one {
+    top: 12.7%;
+  }
+  .planning-photo-two {
+    left: 34%;
+  }
+  .planning-photo-three {
+    top: 33.7%;
+  }
+  .planning-service-pill {
+    height: 48px;
+    padding: 0 20px;
+    font-size: 14px;
+  }
+  .planning-decor-pill {
+    top: 16%;
+    left: 8.6%;
+    transform: none;
+  }
+  .planning-hospitality-pill {
+    top: 56.6%;
+    left: 42.4%;
+    transform: none;
+  }
+  .planning-sticker {
+    display: flex;
+  }
+  .planning-sticker-four {
+    top: 68%;
+    left: 69%;
+    width: 16.9%;
+    aspect-ratio: 1;
+    border-radius: 20px;
+  }
+  .planning-sticker-five {
+    top: 74%;
+    left: 34%;
+    width: 13.3%;
+    aspect-ratio: 1;
+    border-radius: 14px;
+  }
+}
+.planning-sticker {
+  position: absolute;
+  z-index: 3;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(255 255 255 / 32%);
+  background: rgb(255 255 255 / 20%);
+  box-shadow: 0 8px 20px rgb(38 8 15 / 12%);
+  backdrop-filter: blur(2px);
+}
+.planning-sticker img {
+  width: 72%;
+  height: 72%;
+  object-fit: contain;
+}
+.planning-sticker-five img {
+  width: 100%;
+  height: 100%;
+}
+@media (min-width: 1024px) {
+  .packages-ellipse {
+    transform: translateY(calc(-50% + 110px));
+  }
+}
